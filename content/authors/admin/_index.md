@@ -6,7 +6,7 @@ title: Maximilian Swiatlowski
 superuser: true
 
 # Role/position/tagline
-role: Associate Research Scientist
+role: Research Scientist
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -22,13 +22,20 @@ interests:
 - Searching for new physics at particle colliders
 - Reconstruction of hadronic final states at high-energy colliders
 - Deep learning methods to improve measurements and triggering at particle detectors
+- Frontier artificial intelligence for physics
 
 # Education to show in About widget
 education:
   jobs: 
-  - job: Associate Research Scientist (BAE)
+  - job: Research Scientist
     institution: Physical Sciences Division, TRIUMF
-    year: 2019- 
+    year: 2023-present
+  - job: Adjunct Professor, Physics and Astrophysics
+    institution: University of British Columbia
+    year: 2026-present
+  - job: Associate Research Scientist
+    institution: Physical Sciences Division, TRIUMF
+    year: 2019-2023
   - job: McCormick Fellow
     institution: Enrico Fermi Institute, University of Chicago
     year: 2015-2019
