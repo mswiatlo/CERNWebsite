@@ -41,22 +41,30 @@ item:
 #     content: 'A list of ongoing and previous projects I have contributed to'
 #     overlay_color: = ''
 #     overlay_img: 'projects2.png'
-  - title: Resonant HH→4b
-    content: Searches for resonant di-Higgs production decaying to 4 b-jets, featuring novel neural network background estimates
+  - title: ATLAS+CMS HH Combination
+    content: 'Run 2 HH Searches'
     align: center
     overlay_color: '#555'
-    overlay_img: 'hh4b_res.png'
+    overlay_img: 'hh_comb.png'
     overlay_filter: 0.6
-    cta_label: ATL-PHYS-CONF-2021-035
-    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2021-035/'
-  - title: 'Deep Learning for Calorimeter Reconstruction'
-    content: Improving pion and jet reconstruction with image recognition
+    cta_label: 'Phys. Rev. Lett. 137 (2026) 131803'
+    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HIGP-2025-18/'
+  - title: Point Cloud Pion Reconstruction
+    content: 'Transformer, Deep Sets and Graph Neural Network methods for pion reconstruction in ATLAS'
     align: center
     overlay_color: '#555'
-    overlay_img: 'ml4p.png'
+    overlay_img: 'pointcloud.png'
     overlay_filter: 0.6
-    cta_label: ATL-PHYS-PUB-2020-018
-    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PUBNOTES/ATL-PHYS-PUB-2020-018/'
+    cta_label: ATL-PHYS-PUB-2022-040
+    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PUBNOTES/ATL-PHYS-PUB-2022-040/'
+  - title: CaloQVAE
+    content: 'A quantum-assisted surrogate for ATLAS calorimeter showers'
+    align: center
+    overlay_color: '#555'
+    overlay_img: 'caloqvae.png'
+    overlay_filter: 0.6
+    cta_label: PLOT-SIMU-2026-15
+    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PLOTS/SIMU-2026-15'
   - title: Jet Reconstruction
     content: 'ATLAS jet reconstruction and calibration in run 2'
     align: center
@@ -65,14 +73,22 @@ item:
     overlay_filter: 0.6
     cta_label: Eur. Phys. J. C 81 (2021) 689
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/JETM-2018-05/'
-  - title: VBF HH→4b
-    content: 'Searches for resonant and non-resonant di-Higgs VBF production decaying to 4 b-jets'
+  - title: HH→4b Boosted VBF
+    content: 'Search for pair production of boosted Higgs bosons via vector-boson fusion in the bb̄bb̄ final state'
     align: center
     overlay_color: '#333'
-    overlay_img: 'hh4b_vbf.png'
+    overlay_img: 'hh4b_vbf_boosted.png'
     overlay_filter: 0.6
-    cta_label: JHEP 07 (2020) 108
-    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HDBS-2018-18/'
+    cta_label: 'Phys. Lett. B 858 (2024) 139007'
+    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HDBS-2022-02/'
+  - title: HH→4b Non-Resonant
+    content: 'Search for nonresonant HH production in the bb̄bb̄ final state'
+    align: center
+    overlay_color: '#333'
+    overlay_img: 'hh4b_nonres.png'
+    overlay_filter: 0.6
+    cta_label: 'Phys. Rev. D 108 (2023) 052003'
+    cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HDBS-2019-29/'
   - title: Higgsinos
     content: 'Searches for Higgsino pair production decaying to b-jets and missing energy'
     align: center
