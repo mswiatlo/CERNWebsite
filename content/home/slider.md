@@ -46,7 +46,7 @@ item:
     align: center
     overlay_color: '#555'
     overlay_img: 'hh_comb.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: 'Phys. Rev. Lett. 137 (2026) 131803'
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HIGP-2025-18/'
   - title: Point Cloud Pion Reconstruction
@@ -54,7 +54,7 @@ item:
     align: center
     overlay_color: '#555'
     overlay_img: 'pointcloud.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: ATL-PHYS-PUB-2022-040
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PUBNOTES/ATL-PHYS-PUB-2022-040/'
   - title: CaloQVAE
@@ -62,7 +62,7 @@ item:
     align: center
     overlay_color: '#555'
     overlay_img: 'caloqvae.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: PLOT-SIMU-2026-15
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PLOTS/SIMU-2026-15'
   - title: Jet Reconstruction
@@ -70,7 +70,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'jets.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: Eur. Phys. J. C 81 (2021) 689
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/JETM-2018-05/'
   - title: HH→4b Boosted VBF
@@ -78,7 +78,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'hh4b_vbf_boosted.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: 'Phys. Lett. B 858 (2024) 139007'
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HDBS-2022-02/'
   - title: HH→4b Non-Resonant
@@ -86,7 +86,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'hh4b_nonres.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: 'Phys. Rev. D 108 (2023) 052003'
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/HDBS-2019-29/'
   - title: Higgsinos
@@ -94,7 +94,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'higgsinos.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: Phys. Rev. D 98 (2018) 092002
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2017-02/'
   - title: Gluinos
@@ -110,7 +110,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'ftk.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: 'JINST 16 (2021) P07006'
     cta_url: 'https://arxiv.org/abs/2101.05078'
   - title: Soft-drop
@@ -118,7 +118,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'sd.png'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: Phys. Rev. Lett. 121 (2018) 092001
     cta_url: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2017-04/'
   - title: MilliQan
@@ -126,7 +126,7 @@ item:
     align: center
     overlay_color: '#333'
     overlay_img: 'mq3.jpg'
-    overlay_filter: 0.6
+    overlay_filter: 0.8
     cta_label: Phys. Rev. D 102, 032002 (2020)
     cta_url: 'https://arxiv.org/abs/2005.06518'
 ---
