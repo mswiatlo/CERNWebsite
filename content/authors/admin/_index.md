@@ -33,6 +33,9 @@ education:
   - job: Adjunct Professor, Physics and Astrophysics
     institution: University of British Columbia
     year: 2026-present
+  - job: Associate Research Scientist
+    institution: Physical Sciences Division, TRIUMF
+    year: 2019-2023
   - job: McCormick Fellow
     institution: Enrico Fermi Institute, University of Chicago
     year: 2015-2019
