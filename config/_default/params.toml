@@ -267,13 +267,6 @@ plugins_js  = []
   zoom = 15
 
 ############################
-## Marketing
-############################
-[marketing]
-  google_analytics = "G-BNT6H2Q8BZ"
-  google_tag_manager = "G-BNT6H2Q8BZ"
-
-############################
 ## Content Management System
 ############################
 [cms]
